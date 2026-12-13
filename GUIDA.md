@@ -56,7 +56,7 @@ Così solo le persone che crei tu possono vedere i dati.
 2. Sul repository: **Settings → Pages**. In *Build and deployment* scegli
    **Source: Deploy from a branch**, **Branch: `main`**, cartella **`/ (root)`**, e clicca **Save**.
 3. Dopo circa un minuto l'app è online su:
-   **<https://kamizakinano.github.io/x2d-dmitrii/>**
+   **<https://kamizakinano.github.io/X2D-Dmitrii/>**
 
 ## 5. Installa l'app sull'iPhone
 

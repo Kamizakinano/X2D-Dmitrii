@@ -3,7 +3,7 @@
 Web app per tenere traccia delle entrate e dei costi del progetto **X2D Dmitrii**,
 installabile sull'iPhone come un'app e con i dati su un server gratuito (Supabase).
 
-👉 **Per metterla online e installarla: [GUIDA.md](GUIDA.md)**
+👉 **App online: <https://kamizakinano.github.io/X2D-Dmitrii/>** · configurazione del server: [GUIDA.md](GUIDA.md)
 
 ## Funzioni
 
